@@ -13,8 +13,20 @@ monitorando usinas eólicas e fotovoltaicas via Elipse/SCADA e automatizando rel
 com Python, Excel/VBA e Power BI. Atualmente trabalho com proteção de redes de distribuição em média tensão,
 com estudos de curto-circuito, coordenação e seletividade.
 
-**Linguagens:** Python · SQL · MATLAB/Simulink
-
-**Ferramentas:** Power BI · Excel/VBA · Elipse/SCADA
+**Linguagens**
+ 
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" title="SQL" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB/Simulink" title="MATLAB/Simulink" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualbasic/visualbasic-original.svg" alt="VBA" title="VBA" width="40" height="40"/>
+</p>
+ 
+**Ferramentas**
+ 
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/powerbi.svg" alt="Power BI (DAX)" title="Power BI (DAX)" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-excel.svg" alt="Excel" title="Excel" width="40" height="40"/>
+</p>
 
 📫 [LinkedIn](https://www.linkedin.com/in/anastephane)
